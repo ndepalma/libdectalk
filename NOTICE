@@ -1,0 +1,23 @@
+libdectalk
+
+This library is a port of NV Speech Player (https://bitbucket.org/nvaccess/speechplayer)
+Copyright 2014 NV Access Limited.
+
+This program is free software; you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation; version 2.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with
+this program; if not, write to the Free Software Foundation, Inc., 51 Franklin
+Street, Fifth Floor, Boston, MA 02110-1301, USA.
+
+http://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+---
+
+vendor/miniaudio.h is licensed under MIT-0 or Public Domain.
+Copyright 2024 David Reid. See end of that file for license text.

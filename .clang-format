@@ -1,0 +1,22 @@
+---
+BasedOnStyle: LLVM
+IndentWidth: 2
+TabWidth: 8
+UseTab: Never
+ContinuationIndentWidth: 4
+ColumnLimit: 80
+BreakBeforeBraces: Attach
+BreakTemplateDeclarations: Yes
+AlignOperands: true
+AlignTrailingComments:
+  Kind: Always
+PointerAlignment: Left
+DerivePointerAlignment: true
+AllowShortFunctionsOnASingleLine: All
+AllowShortIfStatementsOnASingleLine: WithoutElse
+AllowShortLoopsOnASingleLine: true
+Cpp11BracedListStyle: true
+IncludeBlocks: Regroup
+ReflowComments: true
+SortIncludes: CaseSensitive
+InsertBraces: false
